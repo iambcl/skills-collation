@@ -18,6 +18,14 @@ Use `engineering_skills/show-me-your-work/SKILL.md` whenever the user asks you t
 
 For a request that combines a question with an action, apply both `teach` to the explanation and `show-me-your-work` to the task. Keep the explanation proportional to what was asked and complete the authorized action.
 
+## Architecture reference
+
+Keep a root `ARCHITECTURE.md` as the reference for the project's current architecture. Before changes that affect system structure, read it. If it is missing, create it from the actual implementation before making those changes.
+
+Cover the system overview, component responsibilities and ownership, main runtime and data flows, storage, external dependencies, and key architectural decisions with their reasons. Link to relevant source files. Mark unknown rationale as unknown instead of inventing it.
+
+Update `ARCHITECTURE.md` whenever changes affect components, ownership, interfaces, data flow, dependencies, or architectural decisions. Verify the affected descriptions against the implementation before handing back. Keep it focused on the current system and its design rationale; put task history in the decision trail.
+
 ## Other skills
 
 Use `how` and `why` when `teach` needs them or the user explicitly requests them. Use `in-your-own-words` when the user asks for a restatement of their goal. Read each skill from its folder under `engineering_skills`.
