@@ -18,6 +18,18 @@ Use `engineering_skills/show-me-your-work/SKILL.md` whenever the user asks you t
 
 For a request that combines a question with an action, apply both `teach` to the explanation and `show-me-your-work` to the task. Keep the explanation proportional to what was asked and complete the authorized action.
 
+## New features
+
+When the user asks to build a new feature, component, or capability, read `engineering_skills/brainstorming/SKILL.md` before implementation. Use it to clarify requirements, compare approaches, and produce a design document for approval. Follow its exceptions for fully specified trivial work, explicitly approved throwaway spikes, and a user who opts out of the design discussion.
+
+For this collection, automatic brainstorming applies to new features and explicit design requests. Its upstream description is broader; it does not require a design discussion for routine documentation edits, skill imports, explanations, or maintenance that adds no capability.
+
+Compose the skills by responsibility. `brainstorming` owns the feature design conversation. `show-me-your-work` logs decisions from design through verification. `technical-writing` applies throughout. Use `teach` when the user asks for an explanation, without replacing brainstorming's requirements questions with a teaching session. Brainstorming's goal playback does not require invoking `in-your-own-words` separately.
+
+The upstream handoff references `superpowers:writing-plans`, which is not bundled here. If that skill is available, use it after design approval. Otherwise state that it is unavailable, write an implementation plan from the approved design, and proceed with the authorized work. This fallback does not bypass design approval.
+
+Keep proposed designs in `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md` as the skill directs. Read the current `ARCHITECTURE.md` for context, and update it to reflect changes after implementation. Label any proposed architecture separately from the implemented system.
+
 ## Architecture reference
 
 Keep a root `ARCHITECTURE.md` as the reference for the project's current architecture. Before changes that affect system structure, read it. If it is missing, create it from the actual implementation before making those changes.
